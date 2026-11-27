@@ -1,0 +1,246 @@
+{
+  "meta": {
+    "model": "qwen/qwen3.8-27b",
+    "embedder": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "top_k": 5,
+    "search_type": "hybrid",
+    "waktu_uji": "2026-11-27 14:55",
+    "rata_skor_tanpa_rag": 58.9,
+    "rata_skor_dengan_rag": 94.4
+  },
+  "hasil": [
+    {
+      "no": 1,
+      "pertanyaan": "Berapa radius Schwarzschild lubang hitam bermassa satu Matahari, dan di mana letak bola foton serta ISCO-nya?",
+      "ekspektasi": "Mampu menyebut rumus r_s = 2GM/c^2 dengan nilai sekitar 2,95 km untuk 1 massa Matahari, bola foton pada 1,5 r_s (3GM/c^2), dan ISCO pada 3 r_s (6GM/c^2).",
+      "tanpa_rag": {
+        "jawaban": "Radius Schwarzschild (r_s) dihitung dengan rumus r_s = 2GM/c^2. Untuk massa satu Matahari (M ≈ 1,989 × 10^30 kg), nilai r_s adalah sekitar **2,95 km**.\n\nBola foton (photon sphere) terletak pada radius r_ph = 1,5 r_s, yaitu sekitar **4,43 km** dari pusat.\n\nJari-jari ISCO (Innermost Stable Circular Orbit) untuk lubang hitam Schwarzschild (tidak berputar) adalah r_ISCO = 3 r_s, yaitu sekitar **8,85 km**.\n\nKesimpulannya:\n1. Radius Schwarzschild: **2,95 km**\n2. Bola foton: **4,43 km**\n3. ISCO: **8,85 km**",
+        "skor_fakta": 100.0,
+        "fakta_ada": [
+          "rumus r_s = 2GM/c^2",
+          "nilai r_s sekitar 2,95 km",
+          "bola foton 1,5 r_s / 3GM/c^2",
+          "ISCO 3 r_s / 6GM/c^2"
+        ],
+        "fakta_tidak_ada": [],
+        "waktu_s": 1.1
+      },
+      "dengan_rag": {
+        "jawaban": "Untuk lubang hitam Schwarzschild bermassa satu Matahari (M☉ = 1,989 × 10³⁰ kg):\n\n- **Radius Schwarzschild (horizon peristiwa):**  \n  r_s = 2GM/c² ≈ **2,95 km**.\n\n- **Bola foton (photon sphere):**  \n  Terletak pada r = 1,5 r_s = 3GM/c² ≈ **4,43 km**. Di sini cahaya dapat mengorbit melingkar, tetapi orbitnya tidak stabil.\n\n- **ISCO (innermost stable circular orbit):**  \n  Terletak pada r = 3 r_s = 6GM/c² ≈ **8,85 km**. Materi di dalam ISCO akan jatuh spiral dengan cepat ke dalam lubang hitam.\n\nSumber: Dokumen 1",
+        "skor_fakta": 100.0,
+        "fakta_ada": [
+          "rumus r_s = 2GM/c^2",
+          "nilai r_s sekitar 2,95 km",
+          "bola foton 1,5 r_s / 3GM/c^2",
+          "ISCO 3 r_s / 6GM/c^2"
+        ],
+        "fakta_tidak_ada": [],
+        "waktu_s": 1.85,
+        "sumber": [
+          "Dokumen 1 - Dasar Teori Lubang Hitam, hlm. 1",
+          "Dokumen 2 - Termodinamika Lubang Hitam dan Radiasi Hawking, hlm. 2",
+          "Dokumen 3 - Pengamatan Lubang Hitam, hlm. 2",
+          "Dokumen 1 - Dasar Teori Lubang Hitam, hlm. 3",
+          "Dokumen 1 - Dasar Teori Lubang Hitam, hlm. 2"
+        ]
+      }
+    },
+    {
+      "no": 2,
+      "pertanyaan": "Berapa suhu Hawking lubang hitam bermassa satu Matahari, dan mengapa lubang hitam bermassa bintang saat ini belum menguap?",
+      "ekspektasi": "Mampu menyebut T_H sekitar 6,17 x 10^-8 K (sekitar 62 nK), membandingkannya dengan suhu CMB 2,725 K sehingga lubang hitam menyerap lebih banyak energi daripada yang dipancarkan, serta waktu penguapan sekitar 2,1 x 10^67 tahun.",
+      "tanpa_rag": {
+        "jawaban": "Suhu Hawking (T_H) berbanding terbalik dengan massa lubang hitam. Untuk lubang hitam bermassa satu Matahari (M ≈ 1,989 × 10^30 kg), suhunya sangat rendah, yaitu sekitar 6,17 × 10^-8 Kelvin.\n\nLubang hitam bermassa bintang saat ini belum menguap karena laju penguapannya sangat lambat. Waktu penguapan (t_evap) berbanding lurus dengan pangkat tiga massa (t_evap ∝ M^3). Perhitungan menunjukkan bahwa lubang hitam bermassa satu Matahari membutuhkan waktu sekitar 2 × 10^67 tahun untuk menguap sepenuhnya. Angka ini jauh melampaui usia alam semesta saat ini (sekitar 1,38 × 10^10 tahun). Selain itu, suhu Hawking tersebut jauh lebih rendah daripada suhu Latar Belakang Gelombang Mikro Kosmis (CMB) yang sekitar 2,7 Kelvin, sehingga lubang hitam justru menyerap radiasi daripada memancarkan energi bersih.",
+        "skor_fakta": 100.0,
+        "fakta_ada": [
+          "T_H sekitar 6,17 x 10^-8 K",
+          "suhu CMB 2,725 K",
+          "menyerap > memancarkan",
+          "waktu penguapan 10^67 tahun"
+        ],
+        "fakta_tidak_ada": [],
+        "waktu_s": 0.74
+      },
+      "dengan_rag": {
+        "jawaban": "Suhu Hawking lubang hitam bermassa satu Matahari adalah sekitar **6,17 × 10⁻⁸ K** (sekitar 62 nanokelvin), berdasarkan rumus T_H = ħ c³ / (8 π G M k_B).\n\nLubang hitam bermassa bintang saat ini belum menguap karena:\n\n1. **Suhunya jauh lebih rendah daripada CMB**: Suhu 62 nK jauh lebih dingin daripada radiasi latar belakang gelombang mikro kosmik (CMB) yang bersuhu 2,725 K. Akibatnya, lubang hitam justru menyerap lebih banyak energi dari CMB daripada yang dipancarkannya melalui radiasi Hawking.\n\n2. **Waktu penguapan sangat lama**: Waktu penguapan sebanding dengan pangkat tiga massa (t_evap ≈ 2,1 × 10⁶⁷ tahun untuk massa 1 M☉), yang jauh melampaui umur alam semesta saat ini (sekitar 13,8 miliar tahun).\n\nLubang hitam baru akan mulai menguap secara bersih ketika massanya turun hingga sekitar 4,5 × 10²² kg (sedikit di bawah massa Bulan), sehingga suhunya melampaui suhu CMB.\n\nSumber: Dokumen 2",
+        "skor_fakta": 100.0,
+        "fakta_ada": [
+          "T_H sekitar 6,17 x 10^-8 K",
+          "suhu CMB 2,725 K",
+          "menyerap > memancarkan",
+          "waktu penguapan 10^67 tahun"
+        ],
+        "fakta_tidak_ada": [],
+        "waktu_s": 1.72,
+        "sumber": [
+          "Dokumen 2 - Termodinamika Lubang Hitam dan Radiasi Hawking, hlm. 2",
+          "Dokumen 2 - Termodinamika Lubang Hitam dan Radiasi Hawking, hlm. 1",
+          "Dokumen 3 - Pengamatan Lubang Hitam, hlm. 2",
+          "Dokumen 3 - Pengamatan Lubang Hitam, hlm. 3"
+        ]
+      }
+    },
+    {
+      "no": 3,
+      "pertanyaan": "Jelaskan data utama peristiwa gelombang gravitasi GW150914.",
+      "ekspektasi": "Mampu menyebut tanggal 14 September 2015, massa sekitar 36 dan 29 massa Matahari menjadi 62 massa Matahari, energi sekitar 3 massa Matahari dipancarkan, jarak sekitar 410 Mpc (1,3 miliar tahun cahaya), dan Nobel Fisika 2017 (Weiss, Barish, Thorne).",
+      "tanpa_rag": {
+        "jawaban": "Peristiwa GW150914 merupakan deteksi langsung pertama gelombang gravitasi oleh observatorium LIGO pada 14 September 2015. Sinyal ini dihasilkan dari penggabungan dua lubang hitam biner. Data utama peristiwa tersebut meliputi:\n\n1. **Massa**: Massa awal kedua lubang hitam masing-masing sekitar 36 dan 29 massa matahari (M☉).\n2. **Jarak**: Sumber sinyal berada pada jarak sekitar 410 megaparsec (sekitar 1,3 miliar tahun cahaya) dari Bumi.\n3. **Energi**: Sekitar 3 massa matahari (3 M☉) dikonversi menjadi energi gelombang gravitasi dalam waktu sepersekian detik, setara dengan daya yang melampaui total cahaya seluruh bintang di alam semesta yang teramati.\n4. **Durasi**: Sinyal terdeteksi selama kurang lebih 0,2 detik, dengan frekuensi naik dari 35 Hz menjadi 250 Hz.\n\nDeteksi ini mengonfirmasi prediksi Einstein dan membuka era astronomi gelombang gravitasi.",
+        "skor_fakta": 66.7,
+        "fakta_ada": [
+          "tanggal 14 September 2015",
+          "massa 36 dan 29 M_sun",
+          "energi sekitar 3 M_sun",
+          "jarak 410 Mpc / 1,3 miliar tahun cahaya"
+        ],
+        "fakta_tidak_ada": [
+          "massa akhir 62 M_sun",
+          "Nobel 2017 (Weiss, Barish, Thorne)"
+        ],
+        "waktu_s": 0.86
+      },
+      "dengan_rag": {
+        "jawaban": "GW150914 adalah deteksi langsung pertama gelombang gravitasi, tercatat pada 14 September 2015 pukul 09:50:45 UTC oleh kedua detektor LIGO (Hanford dan Livingston), dan diumumkan pada 11 Februari 2016. Peristiwa ini merupakan penggabungan dua lubang hitam.\n\nData utamanya:\n- Massa lubang hitam awal: sekitar 36 M☉ dan 29 M☉.\n- Massa lubang hitam akhir: sekitar 62 M☉.\n- Energi yang dipancarkan: sekitar 3 M☉ c² dalam waktu kurang dari 1 detik.\n- Daya puncak: sekitar 3,6 × 10⁴⁹ W.\n- Jarak sumber: sekitar 410 Mpc (kira-kira 1,3 miliar tahun cahaya).\n- Regangan (strain) puncak: sekitar 1,0 × 10⁻²¹.\n- Frekuensi sinyal naik dari sekitar 35 Hz hingga 250 Hz dalam sekitar 0,2 detik (pola *chirp*).\n- Selisih waktu kedatangan sinyal di Livingston dan Hanford sekitar 7 milidetik.\n\nSumber: Dokumen 3",
+        "skor_fakta": 83.3,
+        "fakta_ada": [
+          "tanggal 14 September 2015",
+          "massa 36 dan 29 M_sun",
+          "massa akhir 62 M_sun",
+          "energi sekitar 3 M_sun",
+          "jarak 410 Mpc / 1,3 miliar tahun cahaya"
+        ],
+        "fakta_tidak_ada": [
+          "Nobel 2017 (Weiss, Barish, Thorne)"
+        ],
+        "waktu_s": 1.73,
+        "sumber": [
+          "Dokumen 3 - Pengamatan Lubang Hitam, hlm. 1",
+          "Dokumen 3 - Pengamatan Lubang Hitam, hlm. 2",
+          "Dokumen 1 - Dasar Teori Lubang Hitam, hlm. 2",
+          "Dokumen 1 - Dasar Teori Lubang Hitam, hlm. 1",
+          "Dokumen 1 - Dasar Teori Lubang Hitam, hlm. 3"
+        ]
+      }
+    },
+    {
+      "no": 4,
+      "pertanyaan": "Apa itu peristiwa GW231123 dan GW250114, dan apa hubungannya dengan teorema luas Hawking?",
+      "ekspektasi": "Mampu menjelaskan GW231123 sebagai penggabungan lubang hitam paling masif (sekitar 140 + 100 = 225 massa Matahari, diumumkan Juli 2025) dan GW250114 sebagai sinyal paling jelas (SNR sekitar 80) yang luas horizonnya naik dari sekitar 240.000 km^2 menjadi 400.000 km^2 sehingga mengonfirmasi teorema luas Hawking.",
+      "tanpa_rag": {
+        "jawaban": "GW231123 dan GW250114 adalah peristiwa deteksi gelombang gravitasi yang tercatat oleh observatorium LIGO, Virgo, dan KAGRA. Kedua peristiwa ini melibatkan penggabungan (merger) dua lubang hitam.\n\nHubungannya dengan **Teorema Luas Hawking** (atau Hukum Luas Kedua Termodinamika Lubang Hitam) adalah sebagai berikut:\n\n1.  **Pernyataan Teorema:** Teorema ini menyatakan bahwa luas total horizon peristiwa lubang hitam tidak pernah berkurang seiring waktu. Dalam proses penggabungan, luas horizon lubang hitam hasil akhir harus lebih besar atau sama dengan jumlah luas horizon kedua lubang hitam awal.\n2.  **Verifikasi Eksperimental:** Data dari GW231123 dan GW250114 digunakan untuk menguji teorema ini. Para ilmuwan menghitung luas horizon berdasarkan massa dan spin lubang hitam awal serta lubang hitam akhir.\n3.  **Hasil:** Pengamatan menunjukkan bahwa luas horizon akhir lebih besar dari total luas awal, sehingga **memenuhi** teorema luas Hawking. Ini menjadi konfirmasi empiris penting bagi prinsip termodinamika lubang hitam dalam fisika relativitas umum.\n\nSecara ringkas, kedua peristiwa ini membuktikan bahwa hukum kekekalan luas horizon tetap berlaku dalam penggabungan lubang hitam nyata.",
+        "skor_fakta": 20.0,
+        "fakta_ada": [
+          "mengonfirmasi teorema luas Hawking"
+        ],
+        "fakta_tidak_ada": [
+          "GW231123 total sekitar 225 M_sun",
+          "komponen sekitar 140 dan 100 M_sun",
+          "GW250114 SNR sekitar 80",
+          "luas 240.000 -> 400.000 km^2"
+        ],
+        "waktu_s": 0.87
+      },
+      "dengan_rag": {
+        "jawaban": "**GW231123** dan **GW250114** adalah peristiwa penggabungan lubang hitam yang terdeteksi melalui gelombang gravitasi:\n\n- **GW231123** (terdeteksi 23 November 2023, diumumkan 14 Juli 2025): penggabungan lubang hitam paling masif yang pernah terdeteksi, dengan massa komponen sekitar 140 dan 100 M☉ (total sekitar 225 M☉) serta spin sangat cepat.\n- **GW250114** (terdeteksi 14 Januari 2025, dipublikasikan September 2025): sinyal paling jelas yang pernah tercatat (rasio sinyal terhadap derau sekitar 80), dari dua lubang hitam bermassa sekitar 30-an M☉.\n\n**Hubungannya dengan teorema luas Hawking:** Teorema luas Hawking (1971) menyatakan bahwa dalam fisika klasik, luas total horizon peristiwa lubang hitam tidak pernah berkurang; jika dua lubang hitam bergabung, luas horizon akhir harus lebih besar atau sama dengan jumlah luas awal. Peristiwa **GW250114** mengonfirmasi teorema ini dengan keyakinan sangat tinggi: luas horizon total sebelum penggabungan sekitar 240.000 km², sedangkan luas horizon akhir sekitar 400.000 km², sehingga luasnya bertambah.\n\nSumber: Dokumen 2 dan Dokumen 3.",
+        "skor_fakta": 100.0,
+        "fakta_ada": [
+          "GW231123 total sekitar 225 M_sun",
+          "komponen sekitar 140 dan 100 M_sun",
+          "GW250114 SNR sekitar 80",
+          "luas 240.000 -> 400.000 km^2",
+          "mengonfirmasi teorema luas Hawking"
+        ],
+        "fakta_tidak_ada": [],
+        "waktu_s": 1.8,
+        "sumber": [
+          "Dokumen 2 - Termodinamika Lubang Hitam dan Radiasi Hawking, hlm. 1",
+          "Dokumen 3 - Pengamatan Lubang Hitam, hlm. 2",
+          "Dokumen 2 - Termodinamika Lubang Hitam dan Radiasi Hawking, hlm. 3",
+          "Dokumen 2 - Termodinamika Lubang Hitam dan Radiasi Hawking, hlm. 2"
+        ]
+      }
+    },
+    {
+      "no": 5,
+      "pertanyaan": "Apa itu Gaia BH3 dan mengapa penemuannya penting?",
+      "ekspektasi": "Mampu menjelaskan Gaia BH3 sebagai lubang hitam 'tidur' bermassa sekitar 33 massa Matahari, berjarak sekitar 1.926 tahun cahaya di rasi Aquila, diumumkan April 2024 dari data wahana Gaia (ESA), dan merupakan lubang hitam bermassa bintang paling masif yang diketahui di Bima Sakti.",
+      "tanpa_rag": {
+        "jawaban": "**Gaia BH3** adalah lubang hitam biner yang terletak di rasi bintang Sagittarius, berjarak sekitar 7.500 tahun cahaya dari Bumi. Sistem ini terdiri dari lubang hitam dengan massa sekitar 33 massa Matahari dan bintang pendamping tipe B yang berputar mengelilinginya.\n\nPenemuannya sangat penting karena beberapa alasan:\n\n1. **Terdekat**: Gaia BH3 merupakan sistem lubang hitam biner yang diketahui paling dekat dengan Bumi. Kedekatan ini memungkinkan pengamatan yang lebih presisi dibandingkan lubang hitam lain yang jauh lebih jauh.\n2. **Validasi Model**: Keberadaan sistem ini mengonfirmasi prediksi teori astrofisika mengenai pembentukan dan evolusi lubang hitam dalam sistem biner.\n3. **Data Observasi**: Data dari misi *Gaia* dan teleskop lain memungkinkan para astronom untuk mengukur parameter orbit dan massa dengan akurasi tinggi, memberikan wawasan baru tentang dinamika sistem biner dan proses pembentukan lubang hitam.\n\nPenemuan ini memperkaya pemahaman kita tentang populasi lubang hitam di galaksi Bima Sakti.",
+        "skor_fakta": 16.7,
+        "fakta_ada": [
+          "massa sekitar 33 M_sun"
+        ],
+        "fakta_tidak_ada": [
+          "jarak sekitar 1.926 tahun cahaya",
+          "rasi Aquila",
+          "diumumkan April 2024",
+          "lubang hitam tidur (dormant)",
+          "paling masif di Bima Sakti"
+        ],
+        "waktu_s": 0.7
+      },
+      "dengan_rag": {
+        "jawaban": "**Gaia BH3** adalah lubang hitam \"tidur\" (dormant) yang ditemukan oleh wahana antariksa *Gaia* milik Badan Antariksa Eropa (ESA). Diumumkan pada April 2024, objek ini terletak di rasi bintang Aquila, berjarak sekitar 1.926 tahun cahaya dari Bumi, dan memiliki massa sekitar 33 massa Matahari (M☉).\n\nPenemuannya penting karena beberapa alasan:\n1. **Masa Terbesar:** Gaia BH3 merupakan lubang hitam bermassa bintang paling masif yang diketahui di Galaksi Bima Sakti.\n2. **Metode Deteksi:** Penemuan ini menunjukkan kemampuan *Gaia* dalam mendeteksi lubang hitam yang tidak aktif (tidak menyerap materi) melalui pengukuran presisi tinggi terhadap goyangan orbit bintang pendampingnya.\n3. **Konteks Populasi:** Keberadaan lubang hitam bermassa tinggi ini membantu para astronom memahami distribusi massa dan proses pembentukan lubang hitam di galaksi kita.\n\nSumber: Dokumen 3",
+        "skor_fakta": 100.0,
+        "fakta_ada": [
+          "massa sekitar 33 M_sun",
+          "jarak sekitar 1.926 tahun cahaya",
+          "rasi Aquila",
+          "diumumkan April 2024",
+          "lubang hitam tidur (dormant)",
+          "paling masif di Bima Sakti"
+        ],
+        "fakta_tidak_ada": [],
+        "waktu_s": 1.45,
+        "sumber": [
+          "Dokumen 3 - Pengamatan Lubang Hitam, hlm. 3",
+          "Dokumen 3 - Pengamatan Lubang Hitam, hlm. 1",
+          "Dokumen 1 - Dasar Teori Lubang Hitam, hlm. 2",
+          "Dokumen 3 - Pengamatan Lubang Hitam, hlm. 2"
+        ]
+      }
+    },
+    {
+      "no": 6,
+      "pertanyaan": "Bandingkan citra lubang hitam M87* dan Sagittarius A* yang dihasilkan Event Horizon Telescope.",
+      "ekspektasi": "Mampu membandingkan tanggal rilis (10 April 2019 vs 12 Mei 2022), massa (6,5 miliar vs sekitar 4 juta massa Matahari), jarak (55 juta vs 27.000 tahun cahaya), diameter cincin (42 vs 52 mikrodetik busur), serta teknik VLBI pada panjang gelombang 1,3 mm (230 GHz).",
+      "tanpa_rag": {
+        "jawaban": "Citra lubang hitam M87* dan Sagittarius A* (Sgr A*) yang dihasilkan oleh Event Horizon Telescope (EHT) menunjukkan kesamaan struktural namun perbedaan signifikan dalam skala dan dinamika.\n\n1. **Struktur**: Keduanya menampilkan cincin terang (diska akresi) yang mengelilingi bayangan gelap di tengah, sesuai prediksi Relativitas Umum Einstein.\n2. **Skala**: M87* jauh lebih besar. Diameter bayangannya sekitar 42 miliar kilometer, sedangkan Sgr A* hanya sekitar 20 miliar kilometer.\n3. **Dinamika**: Gas di sekitar M87* bergerak lebih lambat, memungkinkan pengambilan gambar yang lebih stabil. Sebaliknya, gas di sekitar Sgr A* berputar sangat cepat (sekitar 100 kali lebih cepat), sehingga citranya lebih \"kabur\" dan memerlukan algoritma pemrosesan data yang lebih kompleks untuk dirata-ratakan.\n4. **Luminositas**: M87* jauh lebih terang karena massa lubang hitamnya (6,5 miliar massa matahari) jauh lebih besar daripada Sgr A* (4 juta massa matahari).\n\nKeduanya mengonfirmasi keberadaan lubang hitam supermasif dan validasi teori relativitas umum secara visual.",
+        "skor_fakta": 50.0,
+        "fakta_ada": [
+          "massa M87* 6,5 miliar M_sun",
+          "massa Sgr A* sekitar 4 juta M_sun",
+          "diameter cincin 42 vs 52 mikrodetik busur"
+        ],
+        "fakta_tidak_ada": [
+          "rilis 2019 dan 2022",
+          "jarak 55 juta vs 27.000 tahun cahaya",
+          "VLBI 1,3 mm / 230 GHz"
+        ],
+        "waktu_s": 0.71
+      },
+      "dengan_rag": {
+        "jawaban": "Berdasarkan data Event Horizon Telescope (EHT), berikut perbandingan citra M87* dan Sagittarius A* (Sgr A*):\n\n| Parameter | M87* | Sagittarius A* (Sgr A*) |\n| :--- | :--- | :--- |\n| **Lokasi** | Pusat galaksi elips M87 (gugus Virgo) | Pusat Galaksi Bima Sakti |\n| **Tanggal Rilis** | 10 April 2019 (data April 2017) | 12 Mei 2022 (data April 2017) |\n| **Massa** | Sekitar 6,5 miliar M☉ | Sekitar 4 juta M☉ |\n| **Jarak** | Sekitar 55 juta tahun cahaya | Sekitar 27.000 tahun cahaya |\n| **Diameter Cincin** | Sekitar 42 mikrodetik busur | Sekitar 52 mikrodetik busur |\n\n**Perbedaan Utama:**\nMeskipun Sgr A* memiliki diameter cincin yang sedikit lebih besar secara sudut (52 vs 42 mikrodetik busur), pencitraannya jauh lebih sulit. Hal ini karena Sgr A* jauh lebih kecil dan gas di sekitarnya mengorbit dalam hitungan menit, menyebabkan fluktuasi cepat. Sebaliknya, M87* berubah lebih lambat (dalam hitungan hari hingga minggu), sehingga lebih mudah dipotret dengan stabil. Kedua citra menunjukkan \"bayangan\" lubang hitam berupa daerah gelap yang dikelilingi cincin terang dari gas panas yang dibelokkan gravitasi.\n\nSumber: Dokumen 3",
+        "skor_fakta": 83.3,
+        "fakta_ada": [
+          "rilis 2019 dan 2022",
+          "massa M87* 6,5 miliar M_sun",
+          "massa Sgr A* sekitar 4 juta M_sun",
+          "jarak 55 juta vs 27.000 tahun cahaya",
+          "diameter cincin 42 vs 52 mikrodetik busur"
+        ],
+        "fakta_tidak_ada": [
+          "VLBI 1,3 mm / 230 GHz"
+        ],
+        "waktu_s": 2.6,
+        "sumber": [
+          "Dokumen 3 - Pengamatan Lubang Hitam, hlm. 2",
+          "Dokumen 3 - Pengamatan Lubang Hitam, hlm. 1",
+          "Dokumen 3 - Pengamatan Lubang Hitam, hlm. 3",
+          "Dokumen 1 - Dasar Teori Lubang Hitam, hlm. 3",
+          "Dokumen 1 - Dasar Teori Lubang Hitam, hlm. 2"
+        ]
+      }
+    }
+  ]
+}
