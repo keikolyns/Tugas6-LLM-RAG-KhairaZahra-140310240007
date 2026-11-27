@@ -5,7 +5,7 @@
     "top_k": 5,
     "waktu_uji": "2026-11-27 14:29",
     "rata_skor_tanpa_rag": 64.4,
-    "rata_skor_dengan_rag": 80.5,
+    "rata_skor_dengan_rag": 80.6,
     "search_type": "vector"
   },
   "hasil": [
