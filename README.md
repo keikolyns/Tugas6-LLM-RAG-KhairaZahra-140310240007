@@ -16,6 +16,7 @@ Knowledge yang dipakai adalah **1 PDF gabungan dari 3 file** dengan topik yang s
 
 | File / Folder | Fungsi |
 | --- | --- |
+| `Laporan_Tugas6_LLM-RAG_KhairaZahra_140310240007.pdf` | **Laporan lengkap** (PDF dari Google Docs). |
 | `config.py` | Pengaturan bersama: model LLM, model embedding, lokasi LanceDB, nama tabel, dan instruksi agent. |
 | `agen.py` | Membuat agent **tanpa RAG** dan **dengan RAG** (model yang sama). |
 | `1_llm_tanpa_rag.py` | Bertanya ke LLM tanpa knowledge. |
@@ -27,7 +28,7 @@ Knowledge yang dipakai adalah **1 PDF gabungan dari 3 file** dengan topik yang s
 | `data/Knowledge_Lubang_Hitam.pdf` | **1 PDF gabungan** (sampul + 3 dokumen) yang dimasukkan ke RAG. |
 | `hasil/` | Hasil akhir (percobaan 2, *hybrid search*) dalam format JSON, CSV, dan Markdown. |
 | `hasil/percobaan1_vector_search/` | Hasil percobaan 1 (*vector search* saja) sebagai pembanding. |
-| `tools/` | Script pembantu: pembuat PDF pengetahuan, penilaian ulang (`skor_ulang.py`), pembuat isi laporan, dan pembuat ZIP. |
+| `tools/` | Script pembantu: pembuat PDF pengetahuan, penilaian ulang (`skor_ulang.py`), pembuat isi laporan (`buat_laporan_html.py`), dan pembuat ZIP. |
 | `tutorial_asli/` | Salinan file tutorial asli dari repositori dosen (sebagai acuan). |
 | `.env.example` | Contoh isi file `.env` (API key **tidak** diunggah ke GitHub). |
 
@@ -128,4 +129,4 @@ Temuan utama:
 - Untuk informasi spesifik dan terbaru (GW231123, GW250114, Gaia BH3), model tanpa RAG menjawab terlalu umum atau **berhalusinasi**. Contohnya, Gaia BH3 disebut berada di rasi Sagittarius dan berjarak 7.500 tahun cahaya, padahal yang benar adalah rasi Aquila dan sekitar 1.926 tahun cahaya. Dengan RAG, jawabannya sesuai dokumen.
 - *Hybrid search* memperbaiki kegagalan *vector search* pada nama khusus.
 
-Tabel jawaban lengkap: [`hasil/hasil_perbandingan.md`](hasil/hasil_perbandingan.md) · isi laporan: [`hasil/laporan.html`](hasil/laporan.html)
+Tabel jawaban lengkap: [`hasil/hasil_perbandingan.md`](hasil/hasil_perbandingan.md) · laporan: [`Laporan_Tugas6_LLM-RAG_KhairaZahra_140310240007.pdf`](Laporan_Tugas6_LLM-RAG_KhairaZahra_140310240007.pdf)
